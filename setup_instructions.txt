@@ -1,0 +1,8 @@
+🧰 Commands Used:
+python --version  
+python -m venv env  
+env\Scripts\activate (Windows)  
+source env/bin/activate (Linux/Mac)  
+pip install django  
+django-admin startproject mysite  
+python manage.py runserver
